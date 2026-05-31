@@ -1,0 +1,30 @@
+# Project Rules
+
+<!--
+  Reference rules. Loaded on demand, not every turn.
+  Group by domain. Each rule is one line where possible.
+-->
+
+## Code
+
+- {{CODE_RULE_1}}
+- {{CODE_RULE_2}}
+
+## API
+
+- {{API_RULE_1}}
+- {{API_RULE_2}}
+
+## UI
+
+- {{UI_RULE_1}}
+- {{UI_RULE_2}}
+
+## Naming
+
+- {{NAMING_RULE_1}}
+
+## Forbidden
+
+- Do not {{FORBIDDEN_1}}.
+- Do not {{FORBIDDEN_2}}.

@@ -1,0 +1,27 @@
+# Roadmap
+
+<!--
+  Legacy agent-local roadmap template.
+  For the canonical durable plan, prefer docs/project-memory/PLANS.md.
+  For current handoff state, prefer docs/project-memory/CONTINUITY.md.
+  For "why we chose X over Y", use decisions.md.
+-->
+
+## Current phase
+
+{{PHASE_NAME}} — {{PHASE_DESCRIPTION}}
+
+## Milestones
+
+- [ ] {{MILESTONE_1}}
+- [ ] {{MILESTONE_2}}
+- [ ] {{MILESTONE_3}}
+
+## Out of scope
+
+- {{OUT_OF_SCOPE_1}}
+- {{OUT_OF_SCOPE_2}}
+
+## Open questions
+
+- {{OPEN_QUESTION_1}}

@@ -1,0 +1,26 @@
+# Decisions Log
+
+<!--
+  Append-only. Each entry is a decision that survives the conversation.
+  Format: date, decision, why, alternatives considered.
+-->
+
+## Format
+
+```
+## YYYY-MM-DD — <short title>
+
+**Decision**: <what was chosen>
+**Why**: <reason — usually a constraint or tradeoff>
+**Alternatives considered**: <briefly>
+**Reversibility**: easy / hard / one-way
+```
+
+---
+
+## YYYY-MM-DD — Example: chose X over Y
+
+**Decision**: Use {{X}} for {{PURPOSE}}.
+**Why**: {{REASON}}.
+**Alternatives considered**: {{Y}} ({{Y_REJECTED_BECAUSE}}), {{Z}} ({{Z_REJECTED_BECAUSE}}).
+**Reversibility**: easy.

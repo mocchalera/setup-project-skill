@@ -1,0 +1,24 @@
+# Goal
+
+<!--
+  North Star for this repository.
+  Every major decision should be checked against whether it helps this goal.
+  Keep this short enough to read at the start of each session.
+-->
+
+{{ONE_SENTENCE_GOAL}}
+
+## Why This Exists
+
+{{WHY_THIS_REPO_EXISTS}}
+
+## Decision Rule
+
+All implementation, design, scope, and tooling decisions should ultimately answer:
+
+> Does this help the repository reach the goal above?
+
+## Non-Goals
+
+- {{NON_GOAL_1}}
+- {{NON_GOAL_2}}

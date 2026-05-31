@@ -1,0 +1,66 @@
+# AGENTS.md
+
+<!--
+  AGENTS.md is a cross-agent README. Codex, Cursor, Jules, Gemini CLI,
+  and other AI coding agents read it. Keep it compact and tool-aware.
+  Detailed procedures belong in .Codex/skills/ or docs/.
+-->
+
+## Project
+
+{{PROJECT_NAME}} — {{ONE_LINE_DESCRIPTION}}
+
+## Setup
+
+```sh
+{{INSTALL_CMD}}
+```
+
+Required toolchain versions:
+
+- {{LANG_RUNTIME}} {{VERSION}}
+- {{PACKAGE_MANAGER}} {{VERSION}}
+
+## Common Commands
+
+| Task | Command |
+|---|---|
+| Dev server | `{{DEV_CMD}}` |
+| Test | `{{TEST_CMD}}` |
+| Lint | `{{LINT_CMD}}` |
+| Typecheck | `{{TYPECHECK_CMD}}` |
+| Build | `{{BUILD_CMD}}` |
+
+## Code Style
+
+- Formatter: {{FORMATTER}} (run on save)
+- Linter: {{LINTER}}
+- Naming: {{NAMING_CONVENTIONS}}
+- Imports: {{IMPORT_CONVENTIONS}}
+
+## Testing Conventions
+
+- Test framework: {{TEST_FRAMEWORK}}
+- Test location: {{TEST_DIR}}
+- Required to pass before commit: yes
+
+## Pull Request Conventions
+
+- Title format: {{PR_TITLE_FORMAT}}
+- Required checks: lint, typecheck, test
+- Required reviewers: {{REVIEWERS}}
+
+## Security Notes
+
+- Secrets are never committed. Use `.env.local`.
+- Do not log user PII.
+- Dependencies are pinned via {{LOCKFILE}}.
+
+## Where Agents Should Look
+
+- North Star: `goal.md`
+- Plans and continuity: `docs/project-memory/`
+- Source: `{{SRC_DIR}}`
+- Tests: `{{TEST_DIR}}`
+- Docs: `{{DOCS_DIR}}`
+- Architecture notes: `{{ARCH_DOC}}`

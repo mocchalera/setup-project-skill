@@ -1,0 +1,31 @@
+# Active Task
+
+<!--
+  Legacy agent-local active task template.
+  For canonical handoff state, prefer docs/project-memory/CONTINUITY.md.
+  Old entries move to decisions.md or get deleted.
+-->
+
+## Goal
+
+{{ONE_SENTENCE_GOAL}}
+
+## Context
+
+{{WHY_THIS_NOW}}
+
+## Plan
+
+1. {{STEP_1}}
+2. {{STEP_2}}
+3. {{STEP_3}}
+
+## Done
+
+- [ ] {{STEP_1}}
+- [ ] {{STEP_2}}
+- [ ] {{STEP_3}}
+
+## Notes for next session
+
+{{HANDOFF_NOTES}}

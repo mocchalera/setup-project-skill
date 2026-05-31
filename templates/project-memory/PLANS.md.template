@@ -1,0 +1,31 @@
+# Plans
+
+<!--
+  Durable project plan.
+  Update this when milestones, scope, or priorities change.
+  For the repository's North Star, see ../../goal.md.
+  For immediate handoff state, see CONTINUITY.md.
+-->
+
+## Current Objective
+
+{{CURRENT_OBJECTIVE}}
+
+## Current Phase
+
+{{PHASE_NAME}} — {{PHASE_DESCRIPTION}}
+
+## Milestones
+
+- [ ] {{MILESTONE_1}}
+- [ ] {{MILESTONE_2}}
+- [ ] {{MILESTONE_3}}
+
+## Out of Scope
+
+- {{OUT_OF_SCOPE_1}}
+- {{OUT_OF_SCOPE_2}}
+
+## Risks and Unknowns
+
+- {{RISK_OR_UNKNOWN_1}}

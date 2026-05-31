@@ -1,0 +1,26 @@
+# Continuity
+
+<!--
+  Current handoff state for the next agent or session.
+  Keep this concise, current, and operational.
+  Durable plans belong in PLANS.md.
+  The repository's North Star belongs in ../../goal.md.
+-->
+
+## Now
+
+{{CURRENT_STATE}}
+
+## Next
+
+1. {{NEXT_STEP_1}}
+2. {{NEXT_STEP_2}}
+3. {{NEXT_STEP_3}}
+
+## Last Verified
+
+- {{COMMAND_OR_CHECK}} — {{RESULT}}
+
+## Open Threads
+
+- {{OPEN_THREAD_1}}
